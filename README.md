@@ -129,6 +129,14 @@ MiningPatternInData/
       <strong>Mathis DELSART</strong>
     </td>
   </tr>
+  <tr>
+    <td width="180" align="left">
+      <img src="https://img.shields.io/badge/GitHub-crespina-black?logo=github" valign="middle"/>
+    </td>
+    <td align="left">
+      <strong>Augustin CRESPIN</strong>
+    </td>
+  </tr>
 </table>
 
 </div>
